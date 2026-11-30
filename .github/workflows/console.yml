@@ -42,7 +42,7 @@ jobs:
       - name: testes (T-106 a T-112)
         run: bun run test
       - run: bun run build
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: console-dist
           path: web/console/dist
