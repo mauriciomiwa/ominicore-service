@@ -30,7 +30,7 @@ jobs:
       run:
         working-directory: web/console
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: oven-sh/setup-bun@v2
         with:
           bun-version-file: web/console/package.json
@@ -57,7 +57,7 @@ jobs:
       run:
         working-directory: web/console
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: oven-sh/setup-bun@v2
         with:
           bun-version-file: web/console/package.json
@@ -85,6 +85,6 @@ jobs:
       matrix:
         ambiente: [prod] # hml adiado (log.md 2026-10-06); volta junto do ambiente
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: T-113, T-114 e T-115 de fora do escritório
         run: ./deploy/aviva2/verificar-exposicao.sh ${{ matrix.ambiente }}
